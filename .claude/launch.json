@@ -1,0 +1,32 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "-e",
+        "process.chdir('E:/Website/API.homepoint');process.env.PORT='5000';process.env.MONGO_URL='mongodb://homepoint:homepoint@157.173.221.91:27018/test?authSource=admin&directConnection=true';require('E:/Website/API.homepoint/index.js')"
+      ],
+      "port": 5000
+    },
+    {
+      "name": "admin",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "-e",
+        "process.chdir('E:/Website/admin_homepoint');process.env.VITE_API_URL='http://localhost:5000';process.argv=[process.argv[0],'vite','--port','5173','--strictPort'];import('file:///E:/Website/admin_homepoint/node_modules/vite/bin/vite.js')"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "site",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "-e",
+        "process.chdir('E:/Website/home-point.co.in');process.env.VITE_API_URL='http://localhost:5000';process.argv=[process.argv[0],'vite','--port','5174','--strictPort'];import('file:///E:/Website/home-point.co.in/node_modules/vite/bin/vite.js')"
+      ],
+      "port": 5174
+    }
+  ]
+}

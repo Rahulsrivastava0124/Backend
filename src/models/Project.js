@@ -76,6 +76,7 @@ const LocationAdvantageSchema = new mongoose.Schema(
 const LayoutSchema = new mongoose.Schema(
   {
     name: String,
+    price: String,
     image: [String],
     carpet_area: String,
     saleable_area: String,
@@ -110,6 +111,7 @@ const AboutSchema = new mongoose.Schema(
 const ProjectSchema = new mongoose.Schema(
   {
     project: project_info,
+    project_url: String,
     hero: HeroSchema,
     overview: OverviewSchema,
     amenities: [String],
